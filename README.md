@@ -9,4 +9,4 @@ Enable Developer mode.
 Click Load unpacked.
 Select the extension's root folder (the folder containing manifest.json).
 Pin Photo Filter to your Chrome toolbar for quick access.
-Make sure the project keeps the file structure expected by the extension:
+Make sure the project keeps the file structure expected by the extension
